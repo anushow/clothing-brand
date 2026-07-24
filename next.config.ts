@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  /* Production-ready config — no dev-only settings */
 };
 
 export default nextConfig;
